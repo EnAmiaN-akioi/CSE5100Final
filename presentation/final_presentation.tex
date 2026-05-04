@@ -1,0 +1,301 @@
+\documentclass[aspectratio=169]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{adjustbox}
+
+\usetheme{Madrid}
+\usecolortheme{default}
+\graphicspath{{../final_report/figures/}{../final_report/tournament/}{final_report/figures/}{final_report/tournament/}}
+
+\title[Gomoku: DQN and AlphaZero]{CSE 5100 Final Project}
+\subtitle{Initial Gomoku Testing on a 6x6 Board}
+\author[Hua, Wang]{Howard Hua \and Alexander Wang}
+\date{Spring 2026}
+
+\AtBeginSection[]
+{
+  \begin{frame}
+    \frametitle{Roadmap}
+    \tableofcontents[currentsection]
+  \end{frame}
+}
+
+\begin{document}
+
+\begin{frame}
+  \titlepage
+\end{frame}
+
+\begin{frame}{Project Goal}
+  \begin{itemize}
+    \item Study reinforcement-learning approaches for Gomoku on a compact board.
+    \item Environment: 6x6 board, alternating turns, 5 stones in a row, column, or diagonal wins.
+    \item First phase: train and compare a regular DQN and an enhanced DQN.
+    \item Second phase: compare three AlphaZero variants from existing training logs.
+    \item Final comparison uses logged evaluation win rates from training.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Model Lineup}
+  \begin{adjustbox}{max width=\textwidth}
+  \begin{tabular}{lll}
+    \toprule
+    Model & Family & Main idea \\
+    \midrule
+    Regular DQN & DQN & Value-based baseline with replay and target network \\
+    Enhanced DQN & DQN & Longer training, larger replay, slower exploration decay \\
+    Original AlphaZero & AlphaZero & Policy-value network with MCTS-guided self-play \\
+    AlphaZero without MCTS & AlphaZero & Policy-value network trained without MCTS \\
+    Enhanced AlphaZero & AlphaZero & MCTS plus tactical immediate win/block adjustment \\
+    \bottomrule
+  \end{tabular}
+  \end{adjustbox}
+\end{frame}
+
+\section{Algorithms}
+
+\begin{frame}{Regular DQN}
+  \begin{columns}
+    \column{0.52\textwidth}
+    \begin{itemize}
+      \item Learns an action-value function over board positions.
+      \item Network input is the board from the current player's perspective.
+      \item Output is one Q-value for each legal cell.
+      \item Illegal actions are masked before action selection.
+    \end{itemize}
+    \column{0.48\textwidth}
+    \begin{block}{Training loop}
+      \begin{itemize}
+        \item Epsilon-greedy self-play
+        \item Replay buffer sampling
+        \item Target network synchronization
+        \item TD loss with masked next-state actions
+      \end{itemize}
+    \end{block}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{DQN Core Equation}
+  \begin{block}{Masked Bellman target}
+    \[
+    \begin{aligned}
+      a_t &=
+      \begin{cases}
+        \text{random legal action}, & \text{with probability } \epsilon \\
+        \arg\max_{a \in \mathcal{A}(s_t)} Q_\theta(s_t,a), & \text{otherwise}
+      \end{cases} \\
+      y_t &= r_t - (1-d_t)\gamma
+      \max_{a' \in \mathcal{A}(s_{t+1})} Q_{\theta^-}(s_{t+1},a')
+    \end{aligned}
+    \]
+    {\footnotesize The minus sign appears because \(s_{t+1}\) is encoded from the next player's perspective.}
+  \end{block}
+
+  \begin{block}{Training loss}
+    \[
+      \mathcal{L}(\theta)
+      = \operatorname{SmoothL1}\left(Q_\theta(s_t,a_t), y_t\right)
+    \]
+    {\footnotesize Replay samples train the online network; \(\theta^-\) is the periodically synchronized target network.}
+  \end{block}
+\end{frame}
+
+\begin{frame}{Enhanced DQN}
+  \begin{itemize}
+    \item Same DQN architecture and training objective as the regular DQN.
+    \item Increased total training from 40,000 to 800,000 DQN actions.
+    \item Increased replay capacity from 50,000 to 200,000 transitions.
+    \item Slower epsilon decay and lower final epsilon.
+    \item Larger evaluation intervals and checkpoint intervals for long runs.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Original AlphaZero}
+  \begin{itemize}
+    \item Uses a policy-value network to predict move probabilities and board value.
+    \item Self-play games generate training examples from the current player's perspective.
+    \item MCTS turns network priors and values into stronger policy targets.
+    \item Training optimizes policy loss plus value loss.
+    \item Logged evaluation compares the current policy against pure MCTS.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Original AlphaZero Core}
+  \begin{block}{MCTS selection}
+    \[
+    \begin{aligned}
+      a^\star &= \arg\max_a \left(Q(s,a) + U(s,a)\right) \\
+      U(s,a) &= c_{\mathrm{puct}} P(s,a)
+      \frac{\sqrt{\sum_b N(s,b)}}{1 + N(s,a)}
+    \end{aligned}
+    \]
+    {\footnotesize \(Q=W/N\) exploits backed-up values; \(U\) explores moves favored by the policy prior \(P\).}
+  \end{block}
+
+  \begin{block}{Self-play target and network loss}
+    \[
+    \begin{aligned}
+      \pi(a \mid s) &= \frac{N(s,a)^{1/\tau}}{\sum_b N(s,b)^{1/\tau}} \\
+      \mathcal{L}(\theta) &= (z - v_\theta(s))^2 - \pi^\top \log p_\theta(s)
+      + c\lVert\theta\rVert_2^2
+    \end{aligned}
+    \]
+    {\footnotesize Root visit counts become the policy target \(\pi\); \(z\) is the final game outcome.}
+  \end{block}
+\end{frame}
+
+\begin{frame}{AlphaZero Without MCTS And Enhanced AlphaZero}
+  \begin{columns}
+    \column{0.48\textwidth}
+    \begin{block}{AlphaZero without MCTS}
+      \begin{itemize}
+        \item Removes MCTS from self-play.
+        \item Uses the policy-value network directly for action selection.
+        \item Tests whether the network can learn without search-guided targets.
+      \end{itemize}
+    \end{block}
+    \column{0.48\textwidth}
+    \begin{block}{Enhanced AlphaZero}
+      \begin{itemize}
+        \item Keeps AlphaZero-style MCTS.
+        \item Adds tactical handling for immediate winning moves.
+        \item Adds tactical handling for urgent blocking moves.
+      \end{itemize}
+    \end{block}
+  \end{columns}
+\end{frame}
+
+\section{Training Results}
+
+\begin{frame}{DQN Training Curves}
+  \centering
+  \includegraphics[width=0.95\textwidth,height=0.78\textheight,keepaspectratio]{dqn_training_curves.png}
+\end{frame}
+
+\begin{frame}{AlphaZero Training Curves}
+  \centering
+  \includegraphics[width=0.95\textwidth,height=0.78\textheight,keepaspectratio]{alphazero_training_curves.png}
+\end{frame}
+
+\begin{frame}{Combined Training Summary}
+  \centering
+  \includegraphics[width=0.95\textwidth,height=0.78\textheight,keepaspectratio]{model_training_summary.png}
+\end{frame}
+
+\section{Comparison}
+
+\begin{frame}{Logged Win-Rate Comparison}
+  \centering
+  \includegraphics[width=0.95\textwidth,height=0.74\textheight,keepaspectratio]{logged_win_rate_comparison.png}
+
+  \vspace{0.2cm}
+  {\footnotesize DQN values are logged against the heuristic agent. AlphaZero values are logged against pure MCTS.}
+\end{frame}
+
+\begin{frame}{Final Logged Metrics}
+  \begin{adjustbox}{max width=\textwidth}
+  \begin{tabular}{lcccc}
+    \toprule
+    Model & Final win rate & Best win rate & Opponent & Final loss \\
+    \midrule
+    Regular DQN & 0.50 & 1.00 & Heuristic & 0.00525 \\
+    Enhanced DQN & 0.875 & 1.00 & Heuristic & 0.00158 \\
+    Original AlphaZero & 0.20 & 0.35 & Pure MCTS & 2.517 \\
+    AlphaZero without MCTS & 0.00 & 0.00 & Pure MCTS & 3.256 \\
+    Enhanced AlphaZero & 0.45 & 0.65 & Pure MCTS & 2.254 \\
+    \bottomrule
+  \end{tabular}
+  \end{adjustbox}
+
+  \vspace{0.25cm}
+  {\footnotesize These are logged evaluation metrics, not a direct five-way round-robin tournament.}
+\end{frame}
+
+\section{Tournament}
+
+\begin{frame}{Color-Swapped Tournament Setup}
+  \begin{itemize}
+    \item Five final models played in a shared 6x6 Gomoku environment.
+    \item Every unordered pair played 20 games with each color assignment.
+    \item Total: 10 model pairs, 40 games per pair, 400 games.
+    \item Main metric: score rate, where win = 1, draw = 0.5, loss = 0.
+    \item Confidence intervals: bootstrap 95\% intervals over per-game scores.
+    \item AlphaZero MCTS variants used 400 playouts per move.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Tournament Leaderboard}
+  \centering
+  \includegraphics[width=0.95\textwidth,height=0.74\textheight,keepaspectratio]{leaderboard_with_ci.png}
+
+  \vspace{0.15cm}
+  {\footnotesize Enhanced DQN had the top aggregate score rate; Original and Enhanced AlphaZero were close behind.}
+\end{frame}
+
+\begin{frame}{Pairwise Tournament Results}
+  \centering
+  \includegraphics[width=0.85\textwidth,height=0.76\textheight,keepaspectratio]{pairwise_score_heatmap.png}
+\end{frame}
+
+\begin{frame}{Color Split}
+  \centering
+  \includegraphics[width=0.95\textwidth,height=0.76\textheight,keepaspectratio]{color_split_summary.png}
+\end{frame}
+
+\begin{frame}{Tournament Summary}
+  \begin{adjustbox}{max width=\textwidth}
+  \begin{tabular}{lcccc}
+    \toprule
+    Model & Score rate & 95\% CI & Wins & Draws \\
+    \midrule
+    Enhanced DQN & 0.750 & [0.713, 0.791] & 80 & 80 \\
+    Original AlphaZero & 0.688 & [0.631, 0.738] & 80 & 60 \\
+    Enhanced AlphaZero & 0.681 & [0.647, 0.719] & 58 & 102 \\
+    Regular DQN & 0.353 & [0.291, 0.416] & 33 & 47 \\
+    AlphaZero without MCTS & 0.028 & [0.013, 0.047] & 0 & 9 \\
+    \bottomrule
+  \end{tabular}
+  \end{adjustbox}
+
+  \vspace{0.25cm}
+  {\footnotesize Each model played 160 total games across the tournament.}
+\end{frame}
+
+\section{Takeaways}
+
+\begin{frame}{Takeaways}
+  \begin{itemize}
+    \item Enhanced DQN improved the final logged heuristic win rate from 0.50 to 0.875.
+    \item Longer DQN training also reduced the final TD loss and Q-target gap.
+    \item AlphaZero without MCTS performed poorly, showing that search guidance mattered.
+    \item Enhanced AlphaZero achieved the strongest AlphaZero logged result in this set.
+    \item The compact 6x6, 5-in-line setting is useful for fast controlled experiments.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Live Demo}
+  \begin{center}
+    \Huge
+    Live Demo
+  \end{center}
+\end{frame}
+
+\begin{frame}{Limitations And Next Steps}
+  \begin{itemize}
+    \item Logged training metrics still use different evaluation opponents.
+    \item The tournament fixes that issue by using one shared 6x6 environment.
+    \item AlphaZero MCTS evaluation is slower because it uses 400 playouts per move.
+    \item Confidence intervals are empirical bootstrap intervals, not theoretical guarantees.
+    \item Future work: retrain all models with multiple seeds and compare seed variance.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Conclusion}
+  \begin{center}
+    \Large
+    On 6x6 Gomoku, added training budget improved DQN, search was critical for AlphaZero, and tactical search improvements produced the strongest AlphaZero logged result.
+  \end{center}
+\end{frame}
+
+\end{document}

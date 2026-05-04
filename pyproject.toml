@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gomoku-research"
+version = "0.1.0"
+description = "Reproducible 6x6 Gomoku research codebase with DQN"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "PyYAML",
+  "torch",
+  "matplotlib",
+  "gradio",
+]
+
+[tool.setuptools.packages.find]
+include = ["gomoku_research*"]

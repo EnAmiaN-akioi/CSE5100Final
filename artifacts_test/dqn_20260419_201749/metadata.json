@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-04-19T20:17:49",
+  "seed": 1,
+  "git_hash": "unknown",
+  "hardware": {
+    "platform": "Linux-4.4.0-x86_64-with-glibc2.41",
+    "python": "3.13.5",
+    "processor": "",
+    "hostname": "562dba2bc17d",
+    "cuda_available": false,
+    "torch": "2.10.0+cpu"
+  },
+  "config": {
+    "agent": "dqn",
+    "seed": 1,
+    "env": {
+      "board_size": 10,
+      "win_length": 5,
+      "strict_illegal": true
+    },
+    "model": {
+      "channels": 64
+    },
+    "training": {
+      "lr": 0.001,
+      "gamma": 0.99,
+      "grad_clip": 5.0,
+      "replay_capacity": 50000,
+      "total_steps": 1500,
+      "batch_size": 64,
+      "warmup_steps": 128,
+      "train_freq": 4,
+      "target_sync_interval": 500,
+      "checkpoint_interval": 500,
+      "eval_interval": 500,
+      "eval_games": 6,
+      "epsilon_start": 1.0,
+      "epsilon_end": 0.05,
+      "epsilon_decay_steps": 30000,
+      "small_step_penalty": 0.001,
+      "opponent": "self"
+    }
+  },
+  "pid": 3305
+}

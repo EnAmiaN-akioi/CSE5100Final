@@ -1,0 +1,6 @@
+model,family,variant,training_x,training_points,final_logged_win_rate,best_logged_win_rate,evaluation_opponent,secondary_logged_win_rate,secondary_opponent,final_loss_metric,final_loss_value,source_csv
+Regular DQN,DQN,standard value-based baseline,40000,10,0.500000,1.000000,heuristic,1.000000,random,td_loss_mean,0.005247,artifacts/matrix/dqn_seed42_20260420_094923/train_jobs/dqn_seed42_20260420_094923/train_metrics.csv
+Enhanced DQN,DQN,longer training budget and replay,800000,32,0.875000,1.000000,heuristic,1.000000,random,td_loss_mean,0.001583,artifacts/matrix/dqn_seed42_20260420_094923/train_jobs/dqn_strong_seed42_20260420_094948/train_metrics.csv
+Original AlphaZero,AlphaZero,policy-value network with MCTS,500,500,0.200000,0.350000,pure MCTS,,,loss,2.517281,alphazero/training_logs/train_progress.csv
+AlphaZero without MCTS,AlphaZero,policy-value network without MCTS,500,500,0.000000,0.000000,pure MCTS,,,loss,3.255807,alphazero/training_logs/raw_train_progress.csv
+Enhanced AlphaZero,AlphaZero,MCTS with tactical win/block boost,500,500,0.450000,0.650000,pure MCTS,,,loss,2.254340,alphazero/training_logs/tactical_train_progress.csv

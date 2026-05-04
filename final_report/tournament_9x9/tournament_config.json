@@ -1,0 +1,64 @@
+{
+  "created_at": "2026-05-03 14:49:55",
+  "board_size": 9,
+  "win_length": 5,
+  "device": "cuda",
+  "cuda_available": true,
+  "games_per_color": 20,
+  "alpha_playouts": 100,
+  "alpha_c_puct": 5.0,
+  "seed": 42,
+  "bootstrap_samples": 2000,
+  "models": [
+    {
+      "key": "regular_dqn",
+      "label": "Regular DQN",
+      "family": "DQN",
+      "variant": "standard value-based baseline",
+      "path": "artifacts/dqn_20260502_134505/checkpoints/dqn_final.pt",
+      "uses_mcts": false,
+      "tactical": false,
+      "raw_policy": false
+    },
+    {
+      "key": "enhanced_dqn",
+      "label": "Enhanced DQN",
+      "family": "DQN",
+      "variant": "longer training budget and replay",
+      "path": "artifacts/dqn_20260502_134815/checkpoints/dqn_final.pt",
+      "uses_mcts": false,
+      "tactical": false,
+      "raw_policy": false
+    },
+    {
+      "key": "original_alphazero",
+      "label": "Original AlphaZero",
+      "family": "AlphaZero",
+      "variant": "policy-value network with MCTS",
+      "path": "alphazero/baseline_policy_9x9/current_policy.model",
+      "uses_mcts": true,
+      "tactical": false,
+      "raw_policy": false
+    },
+    {
+      "key": "raw_alphazero",
+      "label": "AlphaZero without MCTS",
+      "family": "AlphaZero",
+      "variant": "policy-value network without MCTS",
+      "path": "alphazero/raw_policy_9x9/current_policy.model",
+      "uses_mcts": false,
+      "tactical": false,
+      "raw_policy": true
+    },
+    {
+      "key": "enhanced_alphazero",
+      "label": "Enhanced AlphaZero",
+      "family": "AlphaZero",
+      "variant": "MCTS with tactical win/block boost",
+      "path": "alphazero/tactical_policy_9x9/current_policy.model",
+      "uses_mcts": true,
+      "tactical": true,
+      "raw_policy": false
+    }
+  ]
+}

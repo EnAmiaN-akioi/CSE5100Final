@@ -1,0 +1,27 @@
+agent: dqn
+seed: 42
+device: auto
+env:
+  board_size: 9
+  win_length: 5
+  strict_illegal: true
+model:
+  channels: 64
+training:
+  lr: 0.001
+  gamma: 0.99
+  grad_clip: 5.0
+  replay_capacity: 50000
+  total_steps: 40000
+  batch_size: 128
+  warmup_steps: 1000
+  train_freq: 4
+  target_sync_interval: 500
+  checkpoint_interval: 5000
+  eval_interval: 4000
+  eval_games: 20
+  epsilon_start: 1.0
+  epsilon_end: 0.05
+  epsilon_decay_steps: 30000
+  small_step_penalty: 0.001
+  opponent: self

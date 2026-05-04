@@ -1,0 +1,13 @@
+name: dqn_9x9_seed42
+notes:
+  - Runs the two official 9x9 Gomoku DQN experiments with seed 42.
+  - The standard DQN run uses configs/dqn/base.yaml.
+  - The strong DQN run uses configs/dqn/strong.yaml.
+  - Board size and action size are resolved from each DQN config.
+jobs:
+  - name: dqn_9x9_seed42
+    config: configs/dqn/base.yaml
+    seed: 42
+  - name: dqn_9x9_strong_seed42
+    config: configs/dqn/strong.yaml
+    seed: 42

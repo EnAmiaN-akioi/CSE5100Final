@@ -1,0 +1,2587 @@
+2 channel Terms of Service accepted
+Channels:
+ - pytorch
+ - conda-forge
+ - defaults
+Platform: linux-64
+Collecting package metadata (repodata.json): - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | done
+Solving environment: - \ done
+
+## Package Plan ##
+
+  environment location: /home/davinci254254/miniconda3/envs/gomoku_pytorch
+
+  added / updated specs:
+    - cpuonly
+    - numpy
+    - python=3.10
+    - pytorch
+    - torchaudio
+    - torchvision
+
+
+The following packages will be downloaded:
+
+    package                    |            build
+    ---------------------------|-----------------
+    _openmp_mutex-4.5          |           20_gnu          28 KB  conda-forge
+    aom-3.6.1                  |       h59595ed_0         2.6 MB  conda-forge
+    backports.zstd-1.3.0       |  py310h69bd2ac_0         187 KB  conda-forge
+    blas-1.0                   |              mkl           1 KB  conda-forge
+    brotli-python-1.2.0        |  py310hba01987_1         358 KB  conda-forge
+    bzip2-1.0.8                |       hda65f42_9         254 KB  conda-forge
+    certifi-2026.2.25          |     pyhd8ed1ab_0         148 KB  conda-forge
+    charset-normalizer-3.4.7   |     pyhd8ed1ab_0          57 KB  conda-forge
+    cpuonly-2.0                |                0           2 KB  pytorch
+    cpython-3.10.20            |  py310hd8ed1ab_0          50 KB  conda-forge
+    ffmpeg-4.4.2               | gpl_hdf48244_113         9.0 MB  conda-forge
+    filelock-3.29.0            |     pyhd8ed1ab_0          33 KB  conda-forge
+    font-ttf-dejavu-sans-mono-2.37|       hab24e00_0         388 KB  conda-forge
+    font-ttf-inconsolata-3.000 |       h77eed37_0          94 KB  conda-forge
+    font-ttf-source-code-pro-2.038|       h77eed37_0         684 KB  conda-forge
+    font-ttf-ubuntu-0.83       |       h77eed37_3         1.5 MB  conda-forge
+    fontconfig-2.17.1          |       h27c8c51_0         264 KB  conda-forge
+    fonts-conda-ecosystem-1    |                0           4 KB  conda-forge
+    fonts-conda-forge-1        |       hc364b38_1           4 KB  conda-forge
+    freetype-2.14.3            |       ha770c72_0         170 KB  conda-forge
+    giflib-5.2.2               |       hd590300_0          75 KB  conda-forge
+    gmp-6.3.0                  |       hac33072_2         449 KB  conda-forge
+    gmpy2-2.3.0                |  py310h63ebcad_1         235 KB  conda-forge
+    gnutls-3.7.9               |       hb077bed_0         1.9 MB  conda-forge
+    h2-4.3.0                   |     pyhcf101f3_0          94 KB  conda-forge
+    hpack-4.1.0                |     pyhd8ed1ab_0          30 KB  conda-forge
+    hyperframe-6.1.0           |     pyhd8ed1ab_0          17 KB  conda-forge
+    icu-75.1                   |       he02047a_0        11.6 MB  conda-forge
+    idna-3.11                  |     pyhd8ed1ab_0          50 KB  conda-forge
+    jinja2-3.1.6               |     pyhcf101f3_1         118 KB  conda-forge
+    jpeg-9e                    |       h166bdaf_2         269 KB  conda-forge
+    lame-3.100                 |    h166bdaf_1003         496 KB  conda-forge
+    lcms2-2.15                 |       hfd0df8a_0         235 KB  conda-forge
+    ld_impl_linux-64-2.45.1    |default_hbd61a6d_102         711 KB  conda-forge
+    lerc-4.1.0                 |       hdb68285_0         255 KB  conda-forge
+    libblas-3.9.0              |1_h86c2bf4_netlib         199 KB  conda-forge
+    libcblas-3.9.0             |13_h8e06fc2_netlib          53 KB  conda-forge
+    libdeflate-1.17            |       h0b41bf4_0          63 KB  conda-forge
+    libdrm-2.4.125             |       hb03c661_1         304 KB  conda-forge
+    libegl-1.7.0               |       ha4b6fd6_2          44 KB  conda-forge
+    libexpat-2.7.5             |       hecca717_0          75 KB  conda-forge
+    libffi-3.4.6               |       h2dba641_1          56 KB  conda-forge
+    libfreetype-2.14.3         |       ha770c72_0           8 KB  conda-forge
+    libfreetype6-2.14.3        |       h73754d4_0         376 KB  conda-forge
+    libgcc-15.2.0              |      he0feb66_18        1017 KB  conda-forge
+    libgcc-ng-15.2.0           |      h69a702a_18          27 KB  conda-forge
+    libgfortran-ng-15.2.0      |      h69a702a_18          27 KB  conda-forge
+    libgl-1.7.0                |       ha4b6fd6_2         132 KB  conda-forge
+    libglvnd-1.7.0             |       ha4b6fd6_2         129 KB  conda-forge
+    libglx-1.7.0               |       ha4b6fd6_2          74 KB  conda-forge
+    libgomp-15.2.0             |      he0feb66_18         589 KB  conda-forge
+    libhwloc-2.12.1            |default_h3d81e11_1000         2.3 MB  conda-forge
+    libidn2-2.3.8              |       hfac485b_1         136 KB  conda-forge
+    libjpeg-turbo-2.0.0        |       h9bf148f_0         950 KB  pytorch
+    liblapack-3.9.0            |13_h8876d29_netlib         2.7 MB  conda-forge
+    liblzma-5.8.3              |       hb03c661_0         111 KB  conda-forge
+    liblzma-devel-5.8.3        |       hb03c661_0         480 KB  conda-forge
+    libnsl-2.0.1               |       hb9d3cd8_1          33 KB  conda-forge
+    libpciaccess-0.18          |       hb9d3cd8_0          28 KB  conda-forge
+    libpng-1.6.58              |       h421ea60_0         310 KB  conda-forge
+    libsqlite-3.53.0           |       h0c1763c_0         932 KB  conda-forge
+    libstdcxx-15.2.0           |      h934c35e_18         5.6 MB  conda-forge
+    libstdcxx-ng-15.2.0        |      hdf11a46_18          27 KB  conda-forge
+    libtasn1-4.21.0            |       hb03c661_0         114 KB  conda-forge
+    libtiff-4.5.0              |       h6adf6a1_2         397 KB  conda-forge
+    libunistring-0.9.10        |       h7f98852_0         1.4 MB  conda-forge
+    libuuid-2.42               |       h5347b49_0          39 KB  conda-forge
+    libva-2.23.0               |       he1eb515_0         216 KB  conda-forge
+    libvpx-1.13.1              |       h59595ed_0         982 KB  conda-forge
+    libwebp-1.2.4              |       h1daa5a0_1          82 KB  conda-forge
+    libwebp-base-1.2.4         |       h166bdaf_0         404 KB  conda-forge
+    libxcb-1.17.0              |       h8a09558_0         387 KB  conda-forge
+    libxcrypt-4.4.36           |       hd590300_1          98 KB  conda-forge
+    libxml2-2.13.9             |       h04c0eec_0         681 KB  conda-forge
+    libzlib-1.3.2              |       h25fd6f3_2          62 KB  conda-forge
+    llvm-openmp-15.0.7         |       h0cdce71_0         3.1 MB  conda-forge
+    markupsafe-3.0.3           |  py310h3406613_1          23 KB  conda-forge
+    mpc-1.4.0                  |       he0a73b1_0          98 KB  conda-forge
+    mpfr-4.2.2                 |       he0a73b1_0         713 KB  conda-forge
+    mpmath-1.4.1               |     pyhd8ed1ab_0         454 KB  conda-forge
+    ncurses-6.5                |       h2d0b736_3         871 KB  conda-forge
+    nettle-3.9.1               |       h7ab15ed_0         988 KB  conda-forge
+    networkx-3.4.2             |     pyh267e887_2         1.2 MB  conda-forge
+    numpy-2.2.6                |  py310hefbff90_0         7.5 MB  conda-forge
+    openh264-2.3.1             |       hcb278e6_2         702 KB  conda-forge
+    openssl-3.6.2              |       h35e630c_0         3.0 MB  conda-forge
+    p11-kit-0.24.1             |       hc5aa10d_0         4.5 MB  conda-forge
+    packaging-26.1             |     pyhc364b38_0          87 KB  conda-forge
+    pillow-9.4.0               |  py310h6a678d5_0         730 KB
+    pip-26.0.1                 |     pyh8b19718_0         1.1 MB  conda-forge
+    pthread-stubs-0.4          |    hb9d3cd8_1002           8 KB  conda-forge
+    pysocks-1.7.1              |     pyha55dd90_7          21 KB  conda-forge
+    python-3.10.20             |h3c07f61_0_cpython        24.3 MB  conda-forge
+    python_abi-3.10            |          8_cp310           7 KB  conda-forge
+    pytorch-2.5.1              |     py3.10_cpu_0        88.1 MB  pytorch
+    pytorch-mutex-1.0          |              cpu           3 KB  pytorch
+    pyyaml-6.0.3               |  py310h3406613_1         172 KB  conda-forge
+    readline-8.3               |       h853b02a_0         337 KB  conda-forge
+    requests-2.33.1            |     pyhcf101f3_0          62 KB  conda-forge
+    svt-av1-1.4.1              |       hcb278e6_0         2.4 MB  conda-forge
+    sympy-1.14.0               |   pyh2585a3b_106         4.4 MB  conda-forge
+    tbb-2021.13.0              |       h8d10470_4         168 KB  conda-forge
+    tk-8.6.13                  |noxft_h366c992_103         3.1 MB  conda-forge
+    torchaudio-2.5.1           |        py310_cpu         5.0 MB  pytorch
+    torchvision-0.20.1         |        py310_cpu         6.9 MB  pytorch
+    tzdata-2025c               |       hc9c84f9_1         116 KB  conda-forge
+    urllib3-2.6.3              |     pyhd8ed1ab_0         101 KB  conda-forge
+    wayland-1.24.0             |       h3e06ad9_0         323 KB  conda-forge
+    wayland-protocols-1.47     |       hd8ed1ab_0         137 KB  conda-forge
+    wheel-0.46.3               |     pyhd8ed1ab_0          31 KB  conda-forge
+    x264-1!164.3095            |       h166bdaf_2         877 KB  conda-forge
+    x265-3.5                   |       h924138e_3         3.2 MB  conda-forge
+    xorg-libx11-1.8.13         |       he1eb515_0         820 KB  conda-forge
+    xorg-libxau-1.0.12         |       hb03c661_1          15 KB  conda-forge
+    xorg-libxdmcp-1.1.5        |       hb03c661_1          20 KB  conda-forge
+    xorg-libxext-1.3.7         |       hb03c661_0          49 KB  conda-forge
+    xorg-libxfixes-6.0.2       |       hb03c661_0          20 KB  conda-forge
+    xz-5.8.3                   |       ha02ee65_0          24 KB  conda-forge
+    xz-gpl-tools-5.8.3         |       ha02ee65_0          33 KB  conda-forge
+    xz-tools-5.8.3             |       hb03c661_0          94 KB  conda-forge
+    yaml-0.2.5                 |       h280c20c_3          83 KB  conda-forge
+    zlib-1.3.2                 |       h25fd6f3_2          94 KB  conda-forge
+    zstd-1.5.7                 |       hb78ec9c_6         587 KB  conda-forge
+    ------------------------------------------------------------
+                                           Total:       220.1 MB
+
+The following NEW packages will be INSTALLED:
+
+  _openmp_mutex      conda-forge/linux-64::_openmp_mutex-4.5-20_gnu 
+  aom                conda-forge/linux-64::aom-3.6.1-h59595ed_0 
+  backports.zstd     conda-forge/linux-64::backports.zstd-1.3.0-py310h69bd2ac_0 
+  blas               conda-forge/linux-64::blas-1.0-mkl 
+  brotli-python      conda-forge/linux-64::brotli-python-1.2.0-py310hba01987_1 
+  bzip2              conda-forge/linux-64::bzip2-1.0.8-hda65f42_9 
+  ca-certificates    conda-forge/noarch::ca-certificates-2026.2.25-hbd8a1cb_0 
+  certifi            conda-forge/noarch::certifi-2026.2.25-pyhd8ed1ab_0 
+  charset-normalizer conda-forge/noarch::charset-normalizer-3.4.7-pyhd8ed1ab_0 
+  cpuonly            pytorch/noarch::cpuonly-2.0-0 
+  cpython            conda-forge/noarch::cpython-3.10.20-py310hd8ed1ab_0 
+  ffmpeg             conda-forge/linux-64::ffmpeg-4.4.2-gpl_hdf48244_113 
+  filelock           conda-forge/noarch::filelock-3.29.0-pyhd8ed1ab_0 
+  font-ttf-dejavu-s~ conda-forge/noarch::font-ttf-dejavu-sans-mono-2.37-hab24e00_0 
+  font-ttf-inconsol~ conda-forge/noarch::font-ttf-inconsolata-3.000-h77eed37_0 
+  font-ttf-source-c~ conda-forge/noarch::font-ttf-source-code-pro-2.038-h77eed37_0 
+  font-ttf-ubuntu    conda-forge/noarch::font-ttf-ubuntu-0.83-h77eed37_3 
+  fontconfig         conda-forge/linux-64::fontconfig-2.17.1-h27c8c51_0 
+  fonts-conda-ecosy~ conda-forge/noarch::fonts-conda-ecosystem-1-0 
+  fonts-conda-forge  conda-forge/noarch::fonts-conda-forge-1-hc364b38_1 
+  freetype           conda-forge/linux-64::freetype-2.14.3-ha770c72_0 
+  giflib             conda-forge/linux-64::giflib-5.2.2-hd590300_0 
+  gmp                conda-forge/linux-64::gmp-6.3.0-hac33072_2 
+  gmpy2              conda-forge/linux-64::gmpy2-2.3.0-py310h63ebcad_1 
+  gnutls             conda-forge/linux-64::gnutls-3.7.9-hb077bed_0 
+  h2                 conda-forge/noarch::h2-4.3.0-pyhcf101f3_0 
+  hpack              conda-forge/noarch::hpack-4.1.0-pyhd8ed1ab_0 
+  hyperframe         conda-forge/noarch::hyperframe-6.1.0-pyhd8ed1ab_0 
+  icu                conda-forge/linux-64::icu-75.1-he02047a_0 
+  idna               conda-forge/noarch::idna-3.11-pyhd8ed1ab_0 
+  intel-openmp       pkgs/main/linux-64::intel-openmp-2023.0.0-h9e868ea_25371 
+  jinja2             conda-forge/noarch::jinja2-3.1.6-pyhcf101f3_1 
+  jpeg               conda-forge/linux-64::jpeg-9e-h166bdaf_2 
+  lame               conda-forge/linux-64::lame-3.100-h166bdaf_1003 
+  lcms2              conda-forge/linux-64::lcms2-2.15-hfd0df8a_0 
+  ld_impl_linux-64   conda-forge/linux-64::ld_impl_linux-64-2.45.1-default_hbd61a6d_102 
+  lerc               conda-forge/linux-64::lerc-4.1.0-hdb68285_0 
+  libblas            conda-forge/linux-64::libblas-3.9.0-1_h86c2bf4_netlib 
+  libcblas           conda-forge/linux-64::libcblas-3.9.0-13_h8e06fc2_netlib 
+  libdeflate         conda-forge/linux-64::libdeflate-1.17-h0b41bf4_0 
+  libdrm             conda-forge/linux-64::libdrm-2.4.125-hb03c661_1 
+  libegl             conda-forge/linux-64::libegl-1.7.0-ha4b6fd6_2 
+  libexpat           conda-forge/linux-64::libexpat-2.7.5-hecca717_0 
+  libffi             conda-forge/linux-64::libffi-3.4.6-h2dba641_1 
+  libfreetype        conda-forge/linux-64::libfreetype-2.14.3-ha770c72_0 
+  libfreetype6       conda-forge/linux-64::libfreetype6-2.14.3-h73754d4_0 
+  libgcc             conda-forge/linux-64::libgcc-15.2.0-he0feb66_18 
+  libgcc-ng          conda-forge/linux-64::libgcc-ng-15.2.0-h69a702a_18 
+  libgfortran        conda-forge/linux-64::libgfortran-15.2.0-h69a702a_18 
+  libgfortran-ng     conda-forge/linux-64::libgfortran-ng-15.2.0-h69a702a_18 
+  libgfortran5       conda-forge/linux-64::libgfortran5-15.2.0-h68bc16d_18 
+  libgl              conda-forge/linux-64::libgl-1.7.0-ha4b6fd6_2 
+  libglvnd           conda-forge/linux-64::libglvnd-1.7.0-ha4b6fd6_2 
+  libglx             conda-forge/linux-64::libglx-1.7.0-ha4b6fd6_2 
+  libgomp            conda-forge/linux-64::libgomp-15.2.0-he0feb66_18 
+  libhwloc           conda-forge/linux-64::libhwloc-2.12.1-default_h3d81e11_1000 
+  libiconv           conda-forge/linux-64::libiconv-1.18-h3b78370_2 
+  libidn2            conda-forge/linux-64::libidn2-2.3.8-hfac485b_1 
+  libjpeg-turbo      pytorch/linux-64::libjpeg-turbo-2.0.0-h9bf148f_0 
+  liblapack          conda-forge/linux-64::liblapack-3.9.0-13_h8876d29_netlib 
+  liblzma            conda-forge/linux-64::liblzma-5.8.3-hb03c661_0 
+  liblzma-devel      conda-forge/linux-64::liblzma-devel-5.8.3-hb03c661_0 
+  libnsl             conda-forge/linux-64::libnsl-2.0.1-hb9d3cd8_1 
+  libpciaccess       conda-forge/linux-64::libpciaccess-0.18-hb9d3cd8_0 
+  libpng             conda-forge/linux-64::libpng-1.6.58-h421ea60_0 
+  libsqlite          conda-forge/linux-64::libsqlite-3.53.0-h0c1763c_0 
+  libstdcxx          conda-forge/linux-64::libstdcxx-15.2.0-h934c35e_18 
+  libstdcxx-ng       conda-forge/linux-64::libstdcxx-ng-15.2.0-hdf11a46_18 
+  libtasn1           conda-forge/linux-64::libtasn1-4.21.0-hb03c661_0 
+  libtiff            conda-forge/linux-64::libtiff-4.5.0-h6adf6a1_2 
+  libunistring       conda-forge/linux-64::libunistring-0.9.10-h7f98852_0 
+  libuuid            conda-forge/linux-64::libuuid-2.42-h5347b49_0 
+  libva              conda-forge/linux-64::libva-2.23.0-he1eb515_0 
+  libvpx             conda-forge/linux-64::libvpx-1.13.1-h59595ed_0 
+  libwebp            conda-forge/linux-64::libwebp-1.2.4-h1daa5a0_1 
+  libwebp-base       conda-forge/linux-64::libwebp-base-1.2.4-h166bdaf_0 
+  libxcb             conda-forge/linux-64::libxcb-1.17.0-h8a09558_0 
+  libxcrypt          conda-forge/linux-64::libxcrypt-4.4.36-hd590300_1 
+  libxml2            conda-forge/linux-64::libxml2-2.13.9-h04c0eec_0 
+  libzlib            conda-forge/linux-64::libzlib-1.3.2-h25fd6f3_2 
+  llvm-openmp        conda-forge/linux-64::llvm-openmp-15.0.7-h0cdce71_0 
+  markupsafe         conda-forge/linux-64::markupsafe-3.0.3-py310h3406613_1 
+  mkl                pkgs/main/linux-64::mkl-2023.1.0-h213fc3f_46344 
+  mpc                conda-forge/linux-64::mpc-1.4.0-he0a73b1_0 
+  mpfr               conda-forge/linux-64::mpfr-4.2.2-he0a73b1_0 
+  mpmath             conda-forge/noarch::mpmath-1.4.1-pyhd8ed1ab_0 
+  ncurses            conda-forge/linux-64::ncurses-6.5-h2d0b736_3 
+  nettle             conda-forge/linux-64::nettle-3.9.1-h7ab15ed_0 
+  networkx           conda-forge/noarch::networkx-3.4.2-pyh267e887_2 
+  numpy              conda-forge/linux-64::numpy-2.2.6-py310hefbff90_0 
+  openh264           conda-forge/linux-64::openh264-2.3.1-hcb278e6_2 
+  openssl            conda-forge/linux-64::openssl-3.6.2-h35e630c_0 
+  p11-kit            conda-forge/linux-64::p11-kit-0.24.1-hc5aa10d_0 
+  packaging          conda-forge/noarch::packaging-26.1-pyhc364b38_0 
+  pillow             pkgs/main/linux-64::pillow-9.4.0-py310h6a678d5_0 
+  pip                conda-forge/noarch::pip-26.0.1-pyh8b19718_0 
+  pthread-stubs      conda-forge/linux-64::pthread-stubs-0.4-hb9d3cd8_1002 
+  pysocks            conda-forge/noarch::pysocks-1.7.1-pyha55dd90_7 
+  python             conda-forge/linux-64::python-3.10.20-h3c07f61_0_cpython 
+  python_abi         conda-forge/noarch::python_abi-3.10-8_cp310 
+  pytorch            pytorch/linux-64::pytorch-2.5.1-py3.10_cpu_0 
+  pytorch-mutex      pytorch/noarch::pytorch-mutex-1.0-cpu 
+  pyyaml             conda-forge/linux-64::pyyaml-6.0.3-py310h3406613_1 
+  readline           conda-forge/linux-64::readline-8.3-h853b02a_0 
+  requests           conda-forge/noarch::requests-2.33.1-pyhcf101f3_0 
+  setuptools         conda-forge/noarch::setuptools-82.0.1-pyh332efcf_0 
+  svt-av1            conda-forge/linux-64::svt-av1-1.4.1-hcb278e6_0 
+  sympy              conda-forge/noarch::sympy-1.14.0-pyh2585a3b_106 
+  tbb                conda-forge/linux-64::tbb-2021.13.0-h8d10470_4 
+  tk                 conda-forge/linux-64::tk-8.6.13-noxft_h366c992_103 
+  torchaudio         pytorch/linux-64::torchaudio-2.5.1-py310_cpu 
+  torchvision        pytorch/linux-64::torchvision-0.20.1-py310_cpu 
+  typing_extensions  conda-forge/noarch::typing_extensions-4.15.0-pyhcf101f3_0 
+  tzdata             conda-forge/noarch::tzdata-2025c-hc9c84f9_1 
+  urllib3            conda-forge/noarch::urllib3-2.6.3-pyhd8ed1ab_0 
+  wayland            conda-forge/linux-64::wayland-1.24.0-h3e06ad9_0 
+  wayland-protocols  conda-forge/noarch::wayland-protocols-1.47-hd8ed1ab_0 
+  wheel              conda-forge/noarch::wheel-0.46.3-pyhd8ed1ab_0 
+  x264               conda-forge/linux-64::x264-1!164.3095-h166bdaf_2 
+  x265               conda-forge/linux-64::x265-3.5-h924138e_3 
+  xorg-libx11        conda-forge/linux-64::xorg-libx11-1.8.13-he1eb515_0 
+  xorg-libxau        conda-forge/linux-64::xorg-libxau-1.0.12-hb03c661_1 
+  xorg-libxdmcp      conda-forge/linux-64::xorg-libxdmcp-1.1.5-hb03c661_1 
+  xorg-libxext       conda-forge/linux-64::xorg-libxext-1.3.7-hb03c661_0 
+  xorg-libxfixes     conda-forge/linux-64::xorg-libxfixes-6.0.2-hb03c661_0 
+  xz                 conda-forge/linux-64::xz-5.8.3-ha02ee65_0 
+  xz-gpl-tools       conda-forge/linux-64::xz-gpl-tools-5.8.3-ha02ee65_0 
+  xz-tools           conda-forge/linux-64::xz-tools-5.8.3-hb03c661_0 
+  yaml               conda-forge/linux-64::yaml-0.2.5-h280c20c_3 
+  zlib               conda-forge/linux-64::zlib-1.3.2-h25fd6f3_2 
+  zstd               conda-forge/linux-64::zstd-1.5.7-hb78ec9c_6 
+
+
+
+Downloading and Extracting Packages: ...working...pytorch-2.5.1        | 88.1 MB   |            |   0% 
+python-3.10.20       | 24.3 MB   |            |   0% [A
+
+icu-75.1             | 11.6 MB   |            |   0% [A[A
+
+
+ffmpeg-4.4.2         | 9.0 MB    |            |   0% [A[A[A
+
+
+
+numpy-2.2.6          | 7.5 MB    |            |   0% [A[A[A[A
+
+
+
+
+torchvision-0.20.1   | 6.9 MB    |            |   0% [A[A[A[A[A
+
+
+
+
+
+libstdcxx-15.2.0     | 5.6 MB    |            |   0% [A[A[A[A[A[A
+
+
+
+
+
+
+torchaudio-2.5.1     | 5.0 MB    |            |   0% [A[A[A[A[A[A[A
+
+
+
+
+
+
+
+p11-kit-0.24.1       | 4.5 MB    |            |   0% [A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+sympy-1.14.0         | 4.4 MB    |            |   0% [A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+x265-3.5             | 3.2 MB    |            |   0% [A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+tk-8.6.13            | 3.1 MB    |            |   0% [A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+llvm-openmp-15.0.7   | 3.1 MB    |            |   0% [A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+openssl-3.6.2        | 3.0 MB    |            |   0% [A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+liblapack-3.9.0      | 2.7 MB    |            |   0% [A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+aom-3.6.1            | 2.6 MB    |            |   0% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+svt-av1-1.4.1        | 2.4 MB    |            |   0% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+libhwloc-2.12.1      | 2.3 MB    |            |   0% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+gnutls-3.7.9         | 1.9 MB    |            |   0% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ... (more hidden) ...[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+numpy-2.2.6          | 7.5 MB    |            |   0% [A[A[A[A
+
+
+ffmpeg-4.4.2         | 9.0 MB    |            |   0% [A[A[Apytorch-2.5.1        | 88.1 MB   |            |   0% 
+python-3.10.20       | 24.3 MB   |            |   0% [A
+
+icu-75.1             | 11.6 MB   |            |   0% [A[A
+
+
+
+numpy-2.2.6          | 7.5 MB    | 7          |   7% [A[A[A[A
+
+
+ffmpeg-4.4.2         | 9.0 MB    | 5          |   6% [A[A[Apytorch-2.5.1        | 88.1 MB   |            |   1% 
+python-3.10.20       | 24.3 MB   | 1          |   2% [A
+
+icu-75.1             | 11.6 MB   | 4          |   4% [A[A
+
+
+ffmpeg-4.4.2         | 9.0 MB    | ##         |  21% [A[A[Apytorch-2.5.1        | 88.1 MB   | 2          |   2% 
+
+
+
+numpy-2.2.6          | 7.5 MB    | ##6        |  26% [A[A[A[A
+python-3.10.20       | 24.3 MB   | 6          |   6% [A
+
+icu-75.1             | 11.6 MB   | #2         |  12% [A[A
+
+
+ffmpeg-4.4.2         | 9.0 MB    | ###8       |  38% [A[A[A
+
+
+
+numpy-2.2.6          | 7.5 MB    | ####5      |  46% [A[A[A[Apytorch-2.5.1        | 88.1 MB   | 4          |   4% 
+python-3.10.20       | 24.3 MB   | #          |  11% [A
+
+icu-75.1             | 11.6 MB   | ##         |  20% [A[A
+
+
+ffmpeg-4.4.2         | 9.0 MB    | #####5     |  55% [A[A[Apytorch-2.5.1        | 88.1 MB   | 6          |   6% 
+
+
+
+numpy-2.2.6          | 7.5 MB    | ######6    |  66% [A[A[A[A
+python-3.10.20       | 24.3 MB   | #4         |  15% [A
+
+icu-75.1             | 11.6 MB   | ##7        |  28% [A[A
+
+
+ffmpeg-4.4.2         | 9.0 MB    | #######1   |  71% [A[A[Apytorch-2.5.1        | 88.1 MB   | 7          |   8% 
+
+
+
+numpy-2.2.6          | 7.5 MB    | ########2  |  82% [A[A[A[A
+python-3.10.20       | 24.3 MB   | #8         |  18% [A
+
+icu-75.1             | 11.6 MB   | ###4       |  34% [A[A
+
+
+ffmpeg-4.4.2         | 9.0 MB    | #########  |  90% [A[A[Apytorch-2.5.1        | 88.1 MB   | 9          |  10% 
+
+
+
+numpy-2.2.6          | 7.5 MB    | ########## | 100% [A[A[A[A
+
+
+
+numpy-2.2.6          | 7.5 MB    | ########## | 100% [A[A[A[A
+python-3.10.20       | 24.3 MB   | ##3        |  23% [A
+
+icu-75.1             | 11.6 MB   | ####3      |  43% [A[A
+
+
+ffmpeg-4.4.2         | 9.0 MB    | ########## | 100% [A[A[A
+
+
+
+
+torchvision-0.20.1   | 6.9 MB    |            |   0% [A[A[A[A[Apytorch-2.5.1        | 88.1 MB   | #2         |  13% 
+
+
+
+
+
+libstdcxx-15.2.0     | 5.6 MB    |            |   0% [A[A[A[A[A[A
+python-3.10.20       | 24.3 MB   | ##8        |  28% [A
+
+icu-75.1             | 11.6 MB   | #####2     |  53% [A[A
+
+
+ffmpeg-4.4.2         | 9.0 MB    | ########## | 100% [A[A[A
+
+
+
+
+torchvision-0.20.1   | 6.9 MB    | ##         |  20% [A[A[A[A[A
+
+
+
+numpy-2.2.6          | 7.5 MB    | ########## | 100% [A[A[A[A
+
+
+
+
+
+libstdcxx-15.2.0     | 5.6 MB    | ##9        |  29% [A[A[A[A[A[Apytorch-2.5.1        | 88.1 MB   | #4         |  15% 
+
+icu-75.1             | 11.6 MB   | ######     |  61% [A[A
+python-3.10.20       | 24.3 MB   | ###2       |  33% [A
+
+
+
+
+torchvision-0.20.1   | 6.9 MB    | ###9       |  39% [A[A[A[A[A
+
+
+
+
+
+libstdcxx-15.2.0     | 5.6 MB    | #####8     |  58% [A[A[A[A[A[Apytorch-2.5.1        | 88.1 MB   | #6         |  17% 
+
+icu-75.1             | 11.6 MB   | ######8    |  69% [A[A
+python-3.10.20       | 24.3 MB   | ###7       |  37% [A
+
+
+
+
+torchvision-0.20.1   | 6.9 MB    | #####9     |  60% [A[A[A[A[A
+
+
+
+
+
+libstdcxx-15.2.0     | 5.6 MB    | ########7  |  88% [A[A[A[A[A[Apytorch-2.5.1        | 88.1 MB   | #8         |  19% 
+
+icu-75.1             | 11.6 MB   | #######6   |  77% [A[A
+python-3.10.20       | 24.3 MB   | ####1      |  41% [A
+
+
+
+
+
+libstdcxx-15.2.0     | 5.6 MB    | ########## | 100% [A[A[A[A[A[A
+
+
+
+
+torchvision-0.20.1   | 6.9 MB    | ########   |  81% [A[A[A[A[A
+
+
+
+
+
+libstdcxx-15.2.0     | 5.6 MB    | ########## | 100% [A[A[A[A[A[Apytorch-2.5.1        | 88.1 MB   | ##1        |  21% 
+
+icu-75.1             | 11.6 MB   | ########6  |  86% [A[A
+python-3.10.20       | 24.3 MB   | ####6      |  47% [A
+
+
+
+
+
+
+torchaudio-2.5.1     | 5.0 MB    |            |   0% [A[A[A[A[A[A[A
+
+
+
+
+torchvision-0.20.1   | 6.9 MB    | ########## | 100% [A[A[A[A[Apytorch-2.5.1        | 88.1 MB   | ##3        |  24% 
+
+icu-75.1             | 11.6 MB   | #########6 |  97% [A[A
+
+
+
+
+
+
+
+p11-kit-0.24.1       | 4.5 MB    |            |   0% [A[A[A[A[A[A[A[A
+python-3.10.20       | 24.3 MB   | #####2     |  52% [A
+
+
+
+
+
+
+torchaudio-2.5.1     | 5.0 MB    | ####1      |  42% [A[A[A[A[A[A[A
+
+icu-75.1             | 11.6 MB   | ########## | 100% [A[Apytorch-2.5.1        | 88.1 MB   | ##6        |  26% 
+
+
+
+
+
+
+
+p11-kit-0.24.1       | 4.5 MB    | ###3       |  33% [A[A[A[A[A[A[A[A
+python-3.10.20       | 24.3 MB   | #####6     |  57% [A
+
+
+
+
+
+
+torchaudio-2.5.1     | 5.0 MB    | #######8   |  78% [A[A[A[A[A[A[A
+
+icu-75.1             | 11.6 MB   | ########## | 100% [A[A
+
+
+
+
+
+
+
+
+sympy-1.14.0         | 4.4 MB    |            |   0% [A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+torchaudio-2.5.1     | 5.0 MB    | ########## | 100% [A[A[A[A[A[A[A
+
+
+
+
+
+
+
+p11-kit-0.24.1       | 4.5 MB    | ######3    |  64% [A[A[A[A[A[A[A[Apytorch-2.5.1        | 88.1 MB   | ##8        |  28% 
+python-3.10.20       | 24.3 MB   | ######1    |  62% [A
+
+
+
+
+
+
+
+
+sympy-1.14.0         | 4.4 MB    | ##3        |  23% [A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+x265-3.5             | 3.2 MB    |            |   0% [A[A[A[A[A[A[A[A[A[A
+
+
+
+
+torchvision-0.20.1   | 6.9 MB    | ########## | 100% [A[A[A[A[A
+
+
+
+
+torchvision-0.20.1   | 6.9 MB    | ########## | 100% [A[A[A[A[A
+
+
+
+
+
+
+
+p11-kit-0.24.1       | 4.5 MB    | #########5 |  95% [A[A[A[A[A[A[A[Apytorch-2.5.1        | 88.1 MB   | ###        |  31% 
+python-3.10.20       | 24.3 MB   | ######6    |  66% [A
+
+
+
+
+
+
+
+p11-kit-0.24.1       | 4.5 MB    | ########## | 100% [A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+sympy-1.14.0         | 4.4 MB    | ####2      |  43% [A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+x265-3.5             | 3.2 MB    | ######4    |  64% [A[A[A[A[A[A[A[A[A[Apytorch-2.5.1        | 88.1 MB   | ###3       |  33% 
+
+
+
+
+
+
+
+
+
+
+tk-8.6.13            | 3.1 MB    |            |   0% [A[A[A[A[A[A[A[A[A[A[A
+python-3.10.20       | 24.3 MB   | #######1   |  71% [A
+
+
+
+
+
+
+
+
+
+x265-3.5             | 3.2 MB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+sympy-1.14.0         | 4.4 MB    | ######6    |  66% [A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+torchaudio-2.5.1     | 5.0 MB    | ########## | 100% [A[A[A[A[A[A[Apytorch-2.5.1        | 88.1 MB   | ###6       |  36% 
+
+
+
+
+
+
+
+
+
+
+tk-8.6.13            | 3.1 MB    | #####5     |  56% [A[A[A[A[A[A[A[A[A[A[A
+python-3.10.20       | 24.3 MB   | #######6   |  77% [A
+
+
+
+
+
+
+
+
+
+
+
+llvm-openmp-15.0.7   | 3.1 MB    |            |   1% [A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+sympy-1.14.0         | 4.4 MB    | #########3 |  93% [A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+sympy-1.14.0         | 4.4 MB    | ########## | 100% [A[A[A[A[A[A[A[A[Apytorch-2.5.1        | 88.1 MB   | ###8       |  39% 
+
+
+
+
+
+
+
+p11-kit-0.24.1       | 4.5 MB    | ########## | 100% [A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+tk-8.6.13            | 3.1 MB    | #########7 |  98% [A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+llvm-openmp-15.0.7   | 3.1 MB    | ######3    |  63% [A[A[A[A[A[A[A[A[A[A[A[A
+python-3.10.20       | 24.3 MB   | ########1  |  82% [A
+
+
+
+
+
+
+
+
+
+
+tk-8.6.13            | 3.1 MB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+openssl-3.6.2        | 3.0 MB    |            |   1% [A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+llvm-openmp-15.0.7   | 3.1 MB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[Apytorch-2.5.1        | 88.1 MB   | ####1      |  41% 
+
+
+
+
+
+
+
+
+
+
+
+
+
+liblapack-3.9.0      | 2.7 MB    |            |   1% [A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+x265-3.5             | 3.2 MB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+tk-8.6.13            | 3.1 MB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A
+python-3.10.20       | 24.3 MB   | ########7  |  88% [A
+
+
+
+
+
+
+
+
+
+
+
+llvm-openmp-15.0.7   | 3.1 MB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+llvm-openmp-15.0.7   | 3.1 MB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+openssl-3.6.2        | 3.0 MB    | ###9       |  40% [A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+sympy-1.14.0         | 4.4 MB    | ########## | 100% [A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+aom-3.6.1            | 2.6 MB    |            |   1% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+liblapack-3.9.0      | 2.7 MB    | #####8     |  59% [A[A[A[A[A[A[A[A[A[A[A[A[A[Apytorch-2.5.1        | 88.1 MB   | ####3      |  44% 
+
+
+
+
+
+
+
+
+
+
+
+
+openssl-3.6.2        | 3.0 MB    | #######    |  70% [A[A[A[A[A[A[A[A[A[A[A[A[A
+python-3.10.20       | 24.3 MB   | #########2 |  93% [A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+aom-3.6.1            | 2.6 MB    | #####6     |  57% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+liblapack-3.9.0      | 2.7 MB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+liblapack-3.9.0      | 2.7 MB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+liblapack-3.9.0      | 2.7 MB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+aom-3.6.1            | 2.6 MB    | ########8  |  88% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[Apytorch-2.5.1        | 88.1 MB   | ####6      |  46% 
+
+
+
+
+
+
+
+
+
+
+
+
+openssl-3.6.2        | 3.0 MB    | #########6 |  96% [A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+aom-3.6.1            | 2.6 MB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+aom-3.6.1            | 2.6 MB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+python-3.10.20       | 24.3 MB   | #########7 |  98% [A
+
+
+
+
+
+
+
+
+
+
+
+
+openssl-3.6.2        | 3.0 MB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+openssl-3.6.2        | 3.0 MB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+svt-av1-1.4.1        | 2.4 MB    |            |   1% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+python-3.10.20       | 24.3 MB   | ########## | 100% [Apytorch-2.5.1        | 88.1 MB   | ####8      |  49% 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+gnutls-3.7.9         | 1.9 MB    |            |   1% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+svt-av1-1.4.1        | 2.4 MB    | #####3     |  54% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[Apytorch-2.5.1        | 88.1 MB   | #####      |  50% 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ... (more hidden) ...[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+svt-av1-1.4.1        | 2.4 MB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+libhwloc-2.12.1      | 2.3 MB    |            |   1% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+gnutls-3.7.9         | 1.9 MB    | ####2      |  42% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+svt-av1-1.4.1        | 2.4 MB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+python-3.10.20       | 24.3 MB   | ########## | 100% [Apytorch-2.5.1        | 88.1 MB   | #####2     |  53% 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ... (more hidden) ...[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ... (more hidden) ...[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ... (more hidden) ...[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+libhwloc-2.12.1      | 2.3 MB    | ########4  |  85% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+gnutls-3.7.9         | 1.9 MB    | ########7  |  88% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+libhwloc-2.12.1      | 2.3 MB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+gnutls-3.7.9         | 1.9 MB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[Apytorch-2.5.1        | 88.1 MB   | #####5     |  55% 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+libhwloc-2.12.1      | 2.3 MB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+gnutls-3.7.9         | 1.9 MB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[Apytorch-2.5.1        | 88.1 MB   | #####8     |  58% pytorch-2.5.1        | 88.1 MB   | ######1    |  62% pytorch-2.5.1        | 88.1 MB   | ######4    |  64% pytorch-2.5.1        | 88.1 MB   | ######8    |  68% pytorch-2.5.1        | 88.1 MB   | #######1   |  71% pytorch-2.5.1        | 88.1 MB   | #######4   |  75% pytorch-2.5.1        | 88.1 MB   | #######8   |  78% pytorch-2.5.1        | 88.1 MB   | ########2  |  82% pytorch-2.5.1        | 88.1 MB   | ########6  |  86% pytorch-2.5.1        | 88.1 MB   | #########  |  91% pytorch-2.5.1        | 88.1 MB   | #########5 |  95% pytorch-2.5.1        | 88.1 MB   | ########## | 100% pytorch-2.5.1        | 88.1 MB   | ########## | 100% pytorch-2.5.1        | 88.1 MB   | ########## | 100% 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                      [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A                                                     
+                                                     [A
+
+                                                     [A[A
+
+
+                                                     [A[A[A
+
+
+
+                                                     [A[A[A[A
+
+
+
+
+                                                     [A[A[A[A[A
+
+
+
+
+
+                                                     [A[A[A[A[A[A
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+[A
+
+[A[A
+
+
+[A[A[A
+
+
+
+[A[A[A[A
+
+
+
+
+[A[A[A[A[A
+
+
+
+
+
+[A[A[A[A[A[A
+
+
+
+
+
+
+[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+[A
+
+[A[A
+
+
+[A[A[A
+
+
+
+[A[A[A[A
+
+
+
+
+[A[A[A[A[A
+
+
+
+
+
+[A[A[A[A[A[A
+
+
+
+
+
+
+[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+[A
+
+[A[A
+
+
+[A[A[A
+
+
+
+[A[A[A[A
+
+
+
+
+[A[A[A[A[A
+
+
+
+
+
+[A[A[A[A[A[A
+
+
+
+
+
+
+[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+[A
+
+[A[A
+
+
+[A[A[A
+
+
+
+[A[A[A[A
+
+
+
+
+[A[A[A[A[A
+
+
+
+
+
+[A[A[A[A[A[A
+
+
+
+
+
+
+[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+[A
+
+[A[A
+
+
+[A[A[A
+
+
+
+[A[A[A[A
+
+
+
+
+[A[A[A[A[A
+
+
+
+
+
+[A[A[A[A[A[A
+
+
+
+
+
+
+[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+[A
+
+[A[A
+
+
+[A[A[A
+
+
+
+[A[A[A[A
+
+
+
+
+[A[A[A[A[A
+
+
+
+
+
+[A[A[A[A[A[A
+
+
+
+
+
+
+[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A done
+Preparing transaction: / - \ done
+Verifying transaction: / - \ | / - \ | / - done
+Executing transaction: | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / done
+#
+# To activate this environment, use
+#
+#     $ conda activate gomoku_pytorch
+#
+# To deactivate an active environment, use
+#
+#     $ conda deactivate
+

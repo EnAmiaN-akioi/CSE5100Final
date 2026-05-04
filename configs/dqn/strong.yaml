@@ -1,0 +1,12 @@
+base_config: base.yaml
+seed: 42
+training:
+  total_steps: 800000
+  replay_capacity: 200000
+  warmup_steps: 5000
+  batch_size: 128
+  epsilon_decay_steps: 600000
+  epsilon_end: 0.02
+  eval_interval: 25000
+  eval_games: 64
+  checkpoint_interval: 50000

@@ -1,0 +1,6 @@
+model_key,model,family,variant,games,wins,losses,draws,score,score_rate,score_ci_low,score_ci_high,win_rate,win_ci_low,win_ci_high,black_games,black_score_rate,white_games,white_score_rate
+enhanced_dqn,Enhanced DQN,DQN,longer training budget and replay,160,80,0,80,120.000,0.750000,0.712500,0.790625,0.500000,0.423438,0.576562,80,0.750000,80,0.750000
+original_alphazero,Original AlphaZero,AlphaZero,policy-value network with MCTS,160,80,20,60,110.000,0.687500,0.631250,0.737500,0.500000,0.423438,0.576562,80,0.625000,80,0.750000
+enhanced_alphazero,Enhanced AlphaZero,AlphaZero,MCTS with tactical win/block boost,160,58,0,102,109.000,0.681250,0.646797,0.718750,0.362500,0.292043,0.439405,80,0.750000,80,0.612500
+regular_dqn,Regular DQN,DQN,standard value-based baseline,160,33,80,47,56.500,0.353125,0.290625,0.415625,0.206250,0.150800,0.275475,80,0.456250,80,0.250000
+raw_alphazero,AlphaZero without MCTS,AlphaZero,policy-value network without MCTS,160,0,151,9,4.500,0.028125,0.012500,0.046875,0.000000,0.000000,0.023447,80,0.012500,80,0.043750

@@ -1,0 +1,9 @@
+base_config: base.yaml
+seed: 42
+training:
+  total_steps: 1500
+  batch_size: 64
+  warmup_steps: 128
+  checkpoint_interval: 500
+  eval_interval: 500
+  eval_games: 6

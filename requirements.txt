@@ -1,0 +1,6 @@
+numpy
+PyYAML
+torch
+matplotlib
+gradio
+pytest
